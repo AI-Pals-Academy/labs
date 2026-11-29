@@ -186,4 +186,10 @@ Add the complete index.html from this chat as [folder path]/index.html. The phot
 Commit message: "Add café website". Don't change any other files. When you're done, give me the link to the file on GitHub.
 ```
 
+If ChatGPT checks the destination, gets "404 Not Found" and stops, that's expected: the file doesn't exist yet. Reply:
+
+```
+The 404 is expected: the file doesn't exist yet. Please create it as a new file at [folder path]/index.html with the complete latest index.html, commit to main, and send me the link.
+```
+
 If ChatGPT says it can't push, use the manual steps in the workbook (Ship by hand).

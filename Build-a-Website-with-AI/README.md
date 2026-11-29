@@ -19,6 +19,8 @@ You learn a simple three-step method, **Plan → Build → Ship**, then use it t
 | [`cafe-website-lab.zip`](cafe-website-lab.zip) | The starter files: every prompt plus the 8 café photos. Download and unzip |
 | [`cafe-website-lab/`](cafe-website-lab/) | The same starter files, to browse online |
 | [`finished-sites/`](finished-sites/) | The three finished websites (Claude, ChatGPT, Gemini), to compare with yours |
+| [`adda-bean-compare-kit.zip`](adda-bean-compare-kit.zip) | Before and after: all three sites with stock photos and with the café's own photos. Unzip and double-click any file |
+| [`adda-bean-compare-kit/`](adda-bean-compare-kit/) | The same comparison files, to browse online |
 
 ## Quick start
 
@@ -60,5 +62,13 @@ finished-sites/claude/
 ```
 
 Keep `index.html` and `images/` together. If the `images` folder is missing or renamed, the photos break.
+
+## Why the chat preview shows empty photo boxes
+
+After you swap in your own photos, the site looks for them in the `images` folder next to `index.html`. The live preview inside Claude, ChatGPT or Gemini runs on their servers, where that folder doesn't exist, so the photos show as empty boxes. That's normal.
+
+To check your site properly, open `index.html` from your own folder in Chrome (with `images` beside it). Once it's live on Vercel, the photos show everywhere.
+
+The "before" sites don't have this problem because their photos are links to stock photos on the internet.
 
 The café, owner, address and phone number are made up. The photos were generated with ChatGPT to stand in for a real café's photos.
