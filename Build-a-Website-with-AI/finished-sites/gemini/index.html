@@ -3,106 +3,69 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adda Bean Café | Good coffee. Better adda. — Gariahat, Kolkata</title>
-  <meta
-    name="description"
-    content="Adda Bean Café in Gariahat Square Mall, Kolkata. Specialty coffee infused with iconic Kolkata flavours and unhurried space for long adda. Open daily 10 AM – 10 PM."
-  />
+  <title>Adda Bean Café — Good coffee. Better adda.</title>
+  <meta name="description" content="Great coffee, Kolkata flavours, and room for long conversations with friends at Gariahat Square Mall, Kolkata." />
 
   <!-- =====================================================================
-       📸 PHOTO CONFIGURATION — SWAP YOUR OWN PHOTOS HERE
-       Replace any URL below with your own image path (e.g., "./images/latte.jpg")
-       or hosted link. Every photo on the website updates automatically!
-  ====================================================================== -->
+       PHOTO CONFIGURATION — SWAP YOUR OWN PHOTOS HERE
+       Replace any URL below with your own image link or local filename
+       (for example: "images/cold-brew.jpg") and the whole site updates!
+       ===================================================================== -->
   <script>
     const CAFE_IMAGES = {
-      // 1. Hero section main feature photo (specialty coffee & warm café vibe)
-      hero: "images/hero.png",
-
-      // 2. Our Story section photo (cozy café table / coffee pour for long adda)
-      story: "images/story.png",
-
-      // 3. Menu Item 1: Darjeeling Cold Brew (₹220)
+      heroBanner: "images/hero.png",
+      ownerStory: "images/story.png",
       darjeelingColdBrew: "images/cold-brew.png",
-
-      // 4. Menu Item 2: Nolen Gur Latte (₹240)
       nolenGurLatte: "images/latte.png",
-
-      // 5. Menu Item 3: Masala Chai Tiramisu (₹260)
       masalaChaiTiramisu: "images/tiramisu.png",
-
-      // 6. Menu Item 4: Kosha Chicken Croissant (₹280)
       koshaChickenCroissant: "images/croissant.png",
-
-      // 7. Menu Item 5: Kasundi Avocado Toast (₹300)
       kasundiAvocadoToast: "images/avocado-toast.png",
-
-      // 8. Menu Item 6: Mishti Doi Cheesecake (₹250)
       mishtiDoiCheesecake: "images/cheesecake.png"
     };
   </script>
 
-  <!-- Free Google Fonts: Fraunces (Bold Editorial Display) + Plus Jakarta Sans (Clean Modern Body) -->
+  <!-- Free Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
-    /* =====================================================================
-       DESIGN TOKENS & BASE STYLES
-    ====================================================================== */
     :root {
-      --bg-cream: #faf4eb;
-      --bg-cream-alt: #f2e8da;
-      --bg-card: #fffdf9;
-      --espresso: #23130c;
-      --espresso-soft: #4e372c;
-      --espresso-muted: #7a6155;
-      --accent: #e85325;         /* Bright Kolkata terracotta-coral accent */
-      --accent-hover: #cf4116;
-      --accent-soft: #fdebe4;
-      --whatsapp: #1f9d55;
-      --border-subtle: rgba(35, 19, 12, 0.1);
-      --shadow-sm: 0 6px 20px rgba(35, 19, 12, 0.05);
-      --shadow-md: 0 14px 34px rgba(35, 19, 12, 0.09);
-      --shadow-lg: 0 22px 48px rgba(35, 19, 12, 0.14);
-      --radius-card: 24px;
-      --radius-pill: 9999px;
-      --font-display: 'Fraunces', Georgia, serif;
-      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --cream: #FBF6EE;
+      --cream-card: #FFFDF9;
+      --cream-muted: #F2E8D9;
+      --espresso: #23140D;
+      --espresso-soft: #4A352A;
+      --accent: #E85D2A;       /* Terracotta / Tangerine Spice */
+      --accent-hover: #CF4B1B;
+      --accent-soft: #FDECE4;
+      --border-light: rgba(35, 20, 13, 0.1);
+      --shadow-sm: 0 8px 24px rgba(35, 20, 13, 0.06);
+      --shadow-lg: 0 20px 45px rgba(35, 20, 13, 0.12);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
     }
 
-    *,
-    *::before,
-    *::after {
+    * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 84px;
-      background-color: var(--bg-cream);
-      color: var(--espresso);
-      font-family: var(--font-body);
-      -webkit-font-smoothing: antialiased;
-    }
-
     body {
-      background-color: var(--bg-cream);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
       color: var(--espresso);
       line-height: 1.6;
       overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
 
-    img {
-      display: block;
-      max-width: 100%;
-      height: auto;
+    h1, h2, h3, .brand-font {
+      font-family: 'Fraunces', Georgia, serif;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
     }
 
     a {
@@ -110,56 +73,126 @@
       text-decoration: none;
     }
 
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
     .container {
       width: 100%;
-      max-width: 1180px;
+      max-width: 1160px;
       margin: 0 auto;
-      padding: 0 1.25rem;
+      padding: 0 20px;
     }
 
-    @media (min-width: 768px) {
-      .container {
-        padding: 0 2rem;
-      }
+    /* Sticky Top Menu */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(251, 246, 238, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-light);
     }
 
-    /* Typography Helpers */
-    .display-title {
-      font-family: var(--font-display);
-      font-weight: 800;
-      line-height: 1.06;
-      letter-spacing: -0.025em;
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Fraunces', serif;
+      font-weight: 900;
+      font-size: 1.35rem;
       color: var(--espresso);
     }
 
-    .section-eyebrow {
+    .logo-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      display: none;
+      background: var(--espresso);
+      color: var(--cream);
+      padding: 10px 20px;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .menu-toggle {
+      background: var(--cream-muted);
+      border: 1px solid var(--border-light);
+      color: var(--espresso);
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 0.42rem 0.9rem;
-      border-radius: var(--radius-pill);
-      margin-bottom: 1rem;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1.25rem;
     }
 
-    .section-heading {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4.5vw, 3.1rem);
-      font-weight: 800;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.85rem;
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px 20px 24px;
+      background: var(--cream);
+      border-bottom: 1px solid var(--border-light);
     }
 
-    .section-sub {
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      font-weight: 600;
       font-size: 1.05rem;
-      color: var(--espresso-soft);
-      max-width: 60ch;
+      padding: 6px 0;
+    }
+
+    @media (min-width: 820px) {
+      .nav-links { display: flex; }
+      .nav-cta { display: inline-flex; }
+      .menu-toggle { display: none; }
+      .mobile-drawer { display: none !important; }
     }
 
     /* Buttons */
@@ -167,396 +200,210 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.55rem;
-      font-family: var(--font-body);
-      font-weight: 700;
-      font-size: 0.98rem;
-      padding: 0.92rem 1.65rem;
+      gap: 10px;
+      padding: 15px 28px;
       border-radius: var(--radius-pill);
-      border: 2px solid transparent;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
       cursor: pointer;
-      transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
-    }
-
-    .btn:active {
-      transform: scale(0.98);
+      border: 2px solid transparent;
     }
 
     .btn-primary {
-      background-color: var(--espresso);
-      color: var(--bg-cream);
-      box-shadow: 0 10px 24px rgba(35, 19, 12, 0.2);
+      background: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 10px 24px rgba(232, 93, 42, 0.28);
     }
 
     .btn-primary:hover {
-      background-color: var(--accent);
-      border-color: var(--accent);
+      background: var(--accent-hover);
       transform: translateY(-2px);
-      box-shadow: 0 14px 28px rgba(232, 83, 37, 0.3);
+      box-shadow: 0 14px 28px rgba(232, 93, 42, 0.36);
     }
 
-    .btn-accent {
-      background-color: var(--accent);
-      color: #ffffff;
-      box-shadow: 0 10px 24px rgba(232, 83, 37, 0.28);
+    .btn-secondary {
+      background: var(--espresso);
+      color: var(--cream);
     }
 
-    .btn-accent:hover {
-      background-color: var(--accent-hover);
+    .btn-secondary:hover {
+      background: #382116;
       transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
     }
 
-    .btn-outline {
-      background-color: transparent;
-      color: var(--espresso);
-      border-color: rgba(35, 19, 12, 0.24);
-    }
-
-    .btn-outline:hover {
-      border-color: var(--espresso);
-      background-color: rgba(35, 19, 12, 0.05);
-      transform: translateY(-2px);
-    }
-
-    /* =====================================================================
-       1. STICKY TOP MENU
-    ====================================================================== */
-    .navbar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(250, 244, 235, 0.88);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border-subtle);
-      transition: box-shadow 0.25s ease;
-    }
-
-    .navbar.scrolled {
-      box-shadow: 0 8px 26px rgba(35, 19, 12, 0.07);
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 74px;
-      gap: 1rem;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.65rem;
-      font-family: var(--font-display);
-      font-weight: 800;
-      font-size: 1.25rem;
-      letter-spacing: -0.02em;
-      color: var(--espresso);
-    }
-
-    .brand-mark {
-      width: 38px;
-      height: 38px;
-      border-radius: 12px;
-      background: var(--accent);
-      color: #fff;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-      box-shadow: 0 6px 14px rgba(232, 83, 37, 0.28);
-    }
-
-    .nav-links {
-      display: none;
-      align-items: center;
-      gap: 2rem;
-    }
-
-    .nav-links a {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--espresso-soft);
-      position: relative;
-      padding: 0.25rem 0;
-      transition: color 0.2s ease;
-    }
-
-    .nav-links a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -2px;
-      width: 0%;
-      height: 2.5px;
-      border-radius: 2px;
-      background: var(--accent);
-      transition: width 0.25s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--espresso);
-    }
-
-    .nav-links a:hover::after,
-    .nav-links a.active::after {
-      width: 100%;
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-    }
-
-    .nav-cta {
-      padding: 0.58rem 1.15rem;
-      font-size: 0.88rem;
-    }
-
-    .menu-toggle {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
-      border: 1.5px solid var(--border-subtle);
-      background: var(--bg-card);
-      color: var(--espresso);
-      cursor: pointer;
-    }
-
-    @media (min-width: 820px) {
-      .nav-links {
-        display: flex;
-      }
-      .menu-toggle {
-        display: none;
-      }
-    }
-
-    /* Mobile Drawer */
-    .mobile-menu {
-      display: none;
-      flex-direction: column;
-      gap: 0.5rem;
-      padding: 1rem 1.25rem 1.5rem;
-      background: var(--bg-cream);
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .mobile-menu.open {
-      display: flex;
-    }
-
-    .mobile-menu a {
-      padding: 0.8rem 1rem;
-      border-radius: 14px;
-      font-weight: 600;
-      font-size: 1.02rem;
-      color: var(--espresso);
-      transition: background 0.2s ease;
-    }
-
-    .mobile-menu a:hover {
-      background: var(--bg-cream-alt);
-    }
-
-    /* =====================================================================
-       2. HERO SECTION
-    ====================================================================== */
+    /* Hero Section */
     .hero {
-      padding: 2.75rem 0 4rem;
-      position: relative;
-    }
-
-    @media (min-width: 900px) {
-      .hero {
-        padding: 4.5rem 0 5.5rem;
-      }
+      padding: 44px 0 76px;
     }
 
     .hero-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 2.5rem;
+      gap: 36px;
       align-items: center;
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 920px) {
+      .hero {
+        padding: 68px 0 96px;
+      }
       .hero-grid {
-        grid-template-columns: 1.12fr 0.88fr;
-        gap: 3.5rem;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 48px;
       }
     }
 
     .hours-pill {
       display: inline-flex;
       align-items: center;
-      gap: 0.55rem;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      padding: 0.5rem 1rem;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      border: 1px solid rgba(232, 93, 42, 0.25);
+      padding: 8px 16px;
       border-radius: var(--radius-pill);
+      font-weight: 700;
       font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--espresso);
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 1.35rem;
+      margin-bottom: 20px;
     }
 
     .pulse-dot {
-      width: 9px;
-      height: 9px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
-      background: var(--whatsapp);
-      box-shadow: 0 0 0 4px rgba(31, 157, 85, 0.18);
+      background: var(--accent);
+      animation: pulse 2s infinite;
     }
 
-    .hero-title {
-      font-size: clamp(2.85rem, 7vw, 4.85rem);
-      margin-bottom: 0.75rem;
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(232, 93, 42, 0.6); }
+      70% { box-shadow: 0 0 0 8px rgba(232, 93, 42, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(232, 93, 42, 0); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 6vw, 4.7rem);
+      font-weight: 900;
+      margin-bottom: 14px;
+      color: var(--espresso);
     }
 
     .hero-tagline {
-      font-family: var(--font-display);
-      font-style: italic;
-      font-weight: 600;
-      font-size: clamp(1.45rem, 3.2vw, 2.15rem);
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-weight: 700;
       color: var(--accent);
-      margin-bottom: 1.25rem;
+      margin-bottom: 18px;
     }
 
-    .hero-desc {
+    .hero-sub {
       font-size: 1.08rem;
       color: var(--espresso-soft);
-      max-width: 52ch;
-      margin-bottom: 2rem;
+      max-width: 520px;
+      margin-bottom: 30px;
     }
 
-    .hero-buttons {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.9rem;
+      gap: 14px;
     }
 
-    .hero-buttons .btn {
-      flex: 1 1 auto;
-    }
-
-    @media (min-width: 480px) {
-      .hero-buttons .btn {
-        flex: 0 0 auto;
-      }
-    }
-
-    .hero-visual {
+    .hero-image-card {
       position: relative;
-    }
-
-    .hero-image-frame {
-      position: relative;
-      border-radius: 30px;
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      aspect-ratio: 4 / 4.3;
-      background: var(--espresso);
       box-shadow: var(--shadow-lg);
-      border: 6px solid var(--bg-card);
+      aspect-ratio: 4 / 4.2;
+      background: var(--cream-muted);
     }
 
-    .hero-image-frame img {
+    .hero-image-card img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.7s ease;
+      transition: transform 0.6s ease;
     }
 
-    .hero-image-frame:hover img {
-      transform: scale(1.04);
+    .hero-image-card:hover img {
+      transform: scale(1.03);
     }
 
-    .hero-floating-badge {
+    .hero-badge {
       position: absolute;
-      bottom: 1.1rem;
-      left: 1.1rem;
-      right: 1.1rem;
-      background: rgba(35, 19, 12, 0.9);
-      backdrop-filter: blur(10px);
-      color: var(--bg-cream);
-      padding: 1rem 1.2rem;
-      border-radius: 20px;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      background: rgba(35, 20, 13, 0.9);
+      backdrop-filter: blur(8px);
+      color: var(--cream);
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.9rem;
     }
 
-    .hero-floating-badge strong {
-      display: block;
-      font-size: 0.95rem;
-      color: #fff;
+    .hero-badge strong {
+      color: #FFB08E;
     }
 
-    .hero-floating-badge span {
-      font-size: 0.82rem;
-      color: rgba(250, 244, 235, 0.8);
+    /* Section Shared Styles */
+    section {
+      padding: 76px 0;
     }
 
-    .badge-tag {
-      background: var(--accent);
-      color: #fff;
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 0.38rem 0.75rem;
-      border-radius: var(--radius-pill);
-      white-space: nowrap;
+    .section-eyebrow {
+      display: inline-block;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 10px;
     }
 
-    /* =====================================================================
-       3. OUR STORY SECTION
-    ====================================================================== */
+    .section-title {
+      font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+      font-weight: 900;
+      margin-bottom: 16px;
+    }
+
+    .section-lead {
+      font-size: 1.08rem;
+      color: var(--espresso-soft);
+      max-width: 620px;
+    }
+
+    /* Our Story */
     .story-section {
-      padding: 4.5rem 0;
-      background: var(--bg-cream-alt);
-      border-top: 1px solid var(--border-subtle);
-      border-bottom: 1px solid var(--border-subtle);
+      background: var(--cream-muted);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
     }
 
     .story-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 2.5rem;
+      gap: 36px;
       align-items: center;
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 880px) {
       .story-grid {
-        grid-template-columns: 0.92fr 1.08fr;
-        gap: 4rem;
-      }
-    }
-
-    .story-media {
-      position: relative;
-      order: 2;
-    }
-
-    @media (min-width: 900px) {
-      .story-media {
-        order: 1;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 56px;
       }
     }
 
     .story-photo {
-      border-radius: 28px;
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      aspect-ratio: 4 / 4.4;
-      box-shadow: var(--shadow-md);
-      border: 5px solid var(--bg-card);
-      background: var(--espresso);
+      box-shadow: var(--shadow-lg);
+      aspect-ratio: 4 / 3.6;
     }
 
     .story-photo img {
@@ -565,88 +412,60 @@
       object-fit: cover;
     }
 
-    .story-content {
-      order: 1;
-    }
-
-    @media (min-width: 900px) {
-      .story-content {
-        order: 2;
-      }
-    }
-
     .story-quote {
-      font-family: var(--font-display);
-      font-size: clamp(1.22rem, 2.3vw, 1.5rem);
-      font-weight: 600;
-      line-height: 1.45;
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 700;
+      line-height: 1.35;
       color: var(--espresso);
-      background: var(--bg-card);
-      padding: 1.5rem 1.65rem;
-      border-radius: var(--radius-card);
-      border-left: 5px solid var(--accent);
-      box-shadow: var(--shadow-sm);
-      margin: 1.5rem 0;
+      margin: 18px 0 22px;
+      padding-left: 20px;
+      border-left: 4px solid var(--accent);
     }
 
     .story-body {
       color: var(--espresso-soft);
-      font-size: 1.03rem;
-      margin-bottom: 1.75rem;
+      font-size: 1.05rem;
+      margin-bottom: 24px;
     }
 
-    .story-pillars {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.75rem;
+    .founder-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--cream-card);
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
     }
 
-    .pillar-chip {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 18px;
-      padding: 0.95rem 0.85rem;
-      text-align: center;
+    .founder-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--espresso);
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Fraunces', serif;
+      font-weight: 800;
+      font-size: 1rem;
     }
 
-    .pillar-chip strong {
-      display: block;
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-bottom: 0.15rem;
-    }
-
-    .pillar-chip span {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--espresso-soft);
-    }
-
-    /* =====================================================================
-       4. MENU HIGHLIGHTS SECTION (6 CARDS)
-    ====================================================================== */
-    .menu-section {
-      padding: 5rem 0;
-    }
-
-    .section-header-center {
-      text-align: center;
-      max-width: 650px;
-      margin: 0 auto 3rem;
-    }
-
-    .section-header-center .section-sub {
-      margin: 0 auto;
+    /* Menu Highlights */
+    .menu-header {
+      margin-bottom: 42px;
     }
 
     .menu-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 1.5rem;
+      gap: 24px;
     }
 
-    @media (min-width: 620px) {
+    @media (min-width: 640px) {
       .menu-grid {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -655,225 +474,192 @@
     @media (min-width: 980px) {
       .menu-grid {
         grid-template-columns: repeat(3, 1fr);
-        gap: 1.85rem;
       }
     }
 
     .menu-card {
-      background: var(--bg-card);
-      border-radius: var(--radius-card);
+      background: var(--cream-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 1px solid var(--border-subtle);
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
     }
 
     .menu-card:hover {
-      transform: translateY(-7px);
+      transform: translateY(-6px);
       box-shadow: var(--shadow-lg);
     }
 
-    .menu-card-img-wrap {
+    .menu-img-wrap {
       position: relative;
-      aspect-ratio: 16 / 11.5;
+      aspect-ratio: 16 / 11;
       overflow: hidden;
-      background: var(--bg-cream-alt);
+      background: var(--cream-muted);
     }
 
-    .menu-card-img-wrap img {
+    .menu-img-wrap img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.55s ease;
+      transition: transform 0.45s ease;
     }
 
-    .menu-card:hover .menu-card-img-wrap img {
+    .menu-card:hover .menu-img-wrap img {
       transform: scale(1.06);
     }
 
     .price-badge {
       position: absolute;
-      top: 0.9rem;
-      right: 0.9rem;
+      top: 14px;
+      right: 14px;
       background: var(--espresso);
-      color: var(--bg-cream);
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 1.05rem;
-      padding: 0.42rem 0.92rem;
+      color: var(--cream);
+      font-weight: 800;
+      font-size: 0.98rem;
+      padding: 6px 14px;
       border-radius: var(--radius-pill);
-      box-shadow: 0 8px 18px rgba(35, 19, 12, 0.25);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
     }
 
-    .menu-card-body {
-      padding: 1.4rem 1.45rem 1.55rem;
+    .menu-content {
+      padding: 22px 24px 26px;
+      flex: 1;
       display: flex;
       flex-direction: column;
-      flex-grow: 1;
+      justify-content: space-between;
     }
 
-    .menu-card-title {
-      font-family: var(--font-display);
-      font-size: 1.32rem;
-      font-weight: 700;
+    .menu-content h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 8px;
       color: var(--espresso);
-      margin-bottom: 0.45rem;
     }
 
-    .menu-card-desc {
-      font-size: 0.96rem;
+    .menu-content p {
       color: var(--espresso-soft);
-      line-height: 1.55;
+      font-size: 0.96rem;
     }
 
-    /* =====================================================================
-       5. VISIT US SECTION
-    ====================================================================== */
+    /* Visit Us */
     .visit-section {
-      padding: 5rem 0;
       background: var(--espresso);
-      color: var(--bg-cream);
-      border-radius: 36px;
-      margin: 0 0.75rem;
+      color: var(--cream);
     }
 
-    @media (min-width: 768px) {
-      .visit-section {
-        margin: 0 1.5rem;
-        border-radius: 44px;
-      }
-    }
-
-    .visit-section .section-eyebrow {
-      background: rgba(232, 83, 37, 0.2);
-      color: #ff8c66;
-    }
-
-    .visit-section .section-heading {
-      color: #ffffff;
-    }
-
-    .visit-section .section-sub {
-      color: rgba(250, 244, 235, 0.78);
+    .visit-section .section-lead {
+      color: rgba(251, 246, 238, 0.78);
     }
 
     .visit-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 2rem;
-      margin-top: 2.5rem;
+      gap: 32px;
+      margin-top: 40px;
       align-items: stretch;
     }
 
-    @media (min-width: 960px) {
+    @media (min-width: 920px) {
       .visit-grid {
-        grid-template-columns: 1.05fr 0.95fr;
-        gap: 2.5rem;
+        grid-template-columns: 1fr 1fr;
       }
     }
 
     .visit-details {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
     }
 
-    .info-tile {
+    .info-card {
       background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.11);
-      border-radius: 22px;
-      padding: 1.25rem 1.35rem;
+      border: 1px solid rgba(251, 246, 238, 0.12);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
       display: flex;
+      gap: 16px;
       align-items: flex-start;
-      gap: 1rem;
     }
 
     .info-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
       background: var(--accent);
-      color: #fff;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .info-tile h3 {
-      font-family: var(--font-display);
-      font-size: 1.12rem;
-      font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 0.25rem;
-    }
-
-    .info-tile p {
-      font-size: 0.94rem;
-      color: rgba(250, 244, 235, 0.84);
-      line-height: 1.55;
-    }
-
-    .highlight-shop {
-      display: inline-block;
-      margin-top: 0.45rem;
-      background: rgba(232, 83, 37, 0.24);
-      color: #ff9d7d;
-      font-weight: 700;
-      font-size: 0.84rem;
-      padding: 0.28rem 0.72rem;
-      border-radius: var(--radius-pill);
-    }
-
-    .map-wrapper {
-      border-radius: 26px;
-      overflow: hidden;
-      min-height: 360px;
-      border: 2px solid rgba(255, 255, 255, 0.14);
-      box-shadow: var(--shadow-lg);
-      display: flex;
-      flex-direction: column;
-      background: #2f1b12;
-    }
-
-    .map-wrapper iframe {
-      width: 100%;
-      height: 100%;
-      min-height: 360px;
-      border: 0;
-      flex-grow: 1;
-    }
-
-    .map-footer-bar {
-      padding: 0.9rem 1.2rem;
-      background: rgba(20, 10, 6, 0.9);
+      color: #FFFFFF;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      font-size: 0.86rem;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.2rem;
     }
 
-    .map-footer-bar a {
-      color: #ff8c66;
+    .info-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+      color: #FFFFFF;
+    }
+
+    .info-card p {
+      font-size: 0.95rem;
+      color: rgba(251, 246, 238, 0.82);
+    }
+
+    .highlight-chip {
+      display: inline-block;
+      margin-top: 8px;
+      background: rgba(232, 93, 42, 0.22);
+      color: #FFB08E;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .map-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(251, 246, 238, 0.16);
+      min-height: 380px;
+      display: flex;
+      flex-direction: column;
+      background: #1A0E09;
+    }
+
+    .map-card iframe {
+      width: 100%;
+      flex: 1;
+      min-height: 320px;
+      border: 0;
+    }
+
+    .map-footer {
+      padding: 14px 20px;
+      background: #160C07;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.88rem;
+    }
+
+    .map-footer a {
+      color: #FFB08E;
       font-weight: 700;
       text-decoration: underline;
-      text-underline-offset: 3px;
     }
 
-    /* =====================================================================
-       6. CONTACT SECTION
-    ====================================================================== */
-    .contact-section {
-      padding: 5rem 0;
-    }
-
+    /* Contact Section */
     .contact-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 1.15rem;
-      margin-top: 2.5rem;
+      gap: 18px;
+      margin-top: 38px;
     }
 
     @media (min-width: 640px) {
@@ -882,209 +668,111 @@
       }
     }
 
-    @media (min-width: 1024px) {
+    @media (min-width: 980px) {
       .contact-grid {
         grid-template-columns: repeat(4, 1fr);
       }
     }
 
     .contact-card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--border-subtle);
-      border-radius: var(--radius-card);
-      padding: 1.6rem 1.4rem;
+      background: var(--cream-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
       box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 1.1rem;
-      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      gap: 16px;
     }
 
     .contact-card:hover {
-      transform: translateY(-5px);
+      transform: translateY(-4px);
       border-color: var(--accent);
-      box-shadow: var(--shadow-md);
-    }
-
-    .contact-card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      box-shadow: var(--shadow-lg);
     }
 
     .contact-icon {
       width: 48px;
       height: 48px;
-      border-radius: 16px;
+      border-radius: 14px;
       background: var(--accent-soft);
       color: var(--accent);
-      display: grid;
-      place-items: center;
-    }
-
-    .contact-card.whatsapp-featured {
-      background: var(--espresso);
-      color: var(--bg-cream);
-      border-color: var(--espresso);
-    }
-
-    .contact-card.whatsapp-featured .contact-icon {
-      background: var(--whatsapp);
-      color: #fff;
-    }
-
-    .contact-card.whatsapp-featured .contact-label {
-      color: rgba(250, 244, 235, 0.75);
-    }
-
-    .contact-card.whatsapp-featured .contact-value {
-      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
     }
 
     .contact-label {
       font-size: 0.82rem;
-      font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--espresso-muted);
-      margin-bottom: 0.25rem;
+      font-weight: 700;
+      color: var(--espresso-soft);
+      margin-bottom: 4px;
     }
 
     .contact-value {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 700;
+      font-weight: 800;
+      font-size: 1.05rem;
       color: var(--espresso);
       word-break: break-word;
     }
 
-    .contact-action-hint {
-      font-size: 0.86rem;
+    .contact-action {
+      font-size: 0.88rem;
       font-weight: 700;
       color: var(--accent);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
     }
 
-    .contact-card.whatsapp-featured .contact-action-hint {
-      color: #6ee7b7;
-    }
-
-    /* =====================================================================
-       7. FOOTER
-    ====================================================================== */
-    .footer {
-      background: var(--bg-cream-alt);
-      border-top: 1px solid var(--border-subtle);
-      padding: 3rem 0 2.25rem;
-    }
-
-    .footer-top {
-      display: flex;
-      flex-direction: column;
-      gap: 1.75rem;
-      padding-bottom: 2rem;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    @media (min-width: 768px) {
-      .footer-top {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-      }
-    }
-
-    .footer-tagline {
-      font-family: var(--font-display);
-      font-style: italic;
-      color: var(--accent);
-      font-weight: 600;
-      margin-top: 0.3rem;
-    }
-
-    .footer-meta {
-      font-size: 0.9rem;
+    /* Footer */
+    footer {
+      background: var(--cream-muted);
+      border-top: 1px solid var(--border-light);
+      padding: 36px 0;
+      font-size: 0.92rem;
       color: var(--espresso-soft);
-      margin-top: 0.35rem;
     }
 
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1.25rem 1.75rem;
-      font-weight: 600;
-      font-size: 0.94rem;
-    }
-
-    .footer-links a:hover {
-      color: var(--accent);
-    }
-
-    .footer-bottom {
-      padding-top: 1.5rem;
+    .footer-inner {
       display: flex;
       flex-direction: column;
-      gap: 0.5rem;
-      font-size: 0.85rem;
-      color: var(--espresso-muted);
+      gap: 14px;
+      align-items: center;
+      text-align: center;
     }
 
-    @media (min-width: 640px) {
-      .footer-bottom {
+    @media (min-width: 760px) {
+      .footer-inner {
         flex-direction: row;
         justify-content: space-between;
-        align-items: center;
+        text-align: left;
       }
     }
 
-    /* =====================================================================
-       SCROLL REVEAL ANIMATION
-    ====================================================================== */
+    /* Subtle Scroll Reveal */
     .reveal {
       opacity: 0;
       transform: translateY(22px);
-      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: opacity 0.65s ease, transform 0.65s ease;
     }
 
     .reveal.visible {
       opacity: 1;
       transform: translateY(0);
     }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-      html {
-        scroll-behavior: auto;
-      }
-    }
   </style>
 </head>
 <body>
 
-  <!-- =====================================================================
-       1. STICKY TOP MENU
-  ====================================================================== -->
-  <header class="navbar" id="navbar">
+  <!-- 1. STICKY TOP MENU -->
+  <header class="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Adda Bean Café Home">
-        <span class="brand-mark" aria-hidden="true">
-          <!-- Coffee Cup SVG Icon -->
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
-            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
-            <line x1="6" y1="2" x2="6" y2="4" />
-            <line x1="10" y1="2" x2="10" y2="4" />
-            <line x1="14" y1="2" x2="14" y2="4" />
-          </svg>
-        </span>
-        <span>Adda Bean Café</span>
+      <a href="#top" class="logo" aria-label="Adda Bean Café Home">
+        <span class="logo-dot"></span>
+        Adda Bean Café
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
@@ -1094,296 +782,211 @@
         <a href="#contact">Contact</a>
       </nav>
 
-      <div class="nav-actions">
-        <a
-          href="https://wa.me/919000012345?text=Hi%20Adda%20Bean%20Caf%C3%A9!%20Planning%20to%20drop%20by%20for%20coffee%20and%20adda."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-accent nav-cta"
-        >
-          WhatsApp
-        </a>
-        <button
-          class="menu-toggle"
-          id="menuToggle"
-          aria-label="Open navigation menu"
-          aria-expanded="false"
-          aria-controls="mobileMenu"
-        >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="3" y1="7" x2="21" y2="7" />
-            <line x1="3" y1="12" x2="21" y2="12" />
-            <line x1="3" y1="17" x2="21" y2="17" />
-          </svg>
-        </button>
-      </div>
+      <a href="https://wa.me/919000012345?text=Hi%20Adda%20Bean%20Caf%C3%A9!%20Planning%20to%20drop%20by%20soon." target="_blank" rel="noopener" class="nav-cta">
+        WhatsApp Us
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+      </button>
     </div>
 
-    <!-- Mobile Dropdown Navigation -->
-    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
-      <a href="#story">Our Story</a>
-      <a href="#menu">Menu Highlights</a>
-      <a href="#visit">Visit Us & Parking</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#story" class="drawer-link">Our Story</a>
+      <a href="#menu" class="drawer-link">Menu</a>
+      <a href="#visit" class="drawer-link">Visit Us</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+      <a href="https://wa.me/919000012345?text=Hi%20Adda%20Bean%20Caf%C3%A9!%20Planning%20to%20drop%20by%20soon." target="_blank" rel="noopener" style="color: var(--accent);">
+        WhatsApp Us →
+      </a>
+    </div>
   </header>
 
   <main id="top">
-    <!-- =====================================================================
-         2. HERO SECTION
-    ====================================================================== -->
+    <!-- 2. HERO SECTION -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="reveal">
           <div class="hours-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>Open every day, 10 AM – 10 PM</span>
+            <span class="pulse-dot"></span>
+            Open every day · 10 AM – 10 PM
           </div>
-
-          <h1 class="display-title hero-title">Adda Bean Café</h1>
+          <h1>Adda Bean Café</h1>
           <p class="hero-tagline">“Good coffee. Better adda.”</p>
-          <p class="hero-desc">
-            Specialty brews, bold Kolkata flavours, and big comfortable tables built for three-hour catch-ups that never feel rushed. Right in the heart of Gariahat.
+          <p class="hero-sub">
+            Specialty brews infused with unmistakable Kolkata soul—and plenty of room for unhurried conversations right in the heart of Gariahat.
           </p>
-
-          <div class="hero-buttons">
-            <a href="#visit" class="btn btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                <circle cx="12" cy="10" r="3" />
-              </svg>
-              Find us
-            </a>
-            <a
-              href="https://wa.me/919000012345?text=Hey%20Adda%20Bean%20Caf%C3%A9!%20Would%20love%20to%20check%20if%20there%27s%20a%20table%20free."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-outline"
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-              </svg>
+          <div class="hero-actions">
+            <a href="#visit" class="btn btn-primary">Find us</a>
+            <a href="https://wa.me/919000012345?text=Hi%20Adda%20Bean%20Caf%C3%A9!%20I%27d%20love%20to%20know%20more%20about%20the%20caf%C3%A9." target="_blank" rel="noopener" class="btn btn-secondary">
               WhatsApp us
             </a>
           </div>
         </div>
 
-        <div class="hero-visual reveal">
-          <div class="hero-image-frame">
-            <img
-              data-img="hero"
-              alt="Freshly poured specialty latte on a warm wooden table at Adda Bean Café in Kolkata"
-            />
-            <div class="hero-floating-badge">
-              <div>
-                <strong>Gariahat Square Mall</strong>
-                <span>Shop 214, 2nd Floor · Next to Food Court</span>
-              </div>
-              <span class="badge-tag">Kolkata 700029</span>
-            </div>
+        <div class="hero-image-card reveal">
+          <img data-img="heroBanner" src="" alt="Warm specialty coffee table spread at Adda Bean Café in Gariahat, Kolkata" />
+          <div class="hero-badge">
+            <span>Gariahat Square Mall · 2nd Floor</span>
+            <strong>Shop 214</strong>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =====================================================================
-         3. OUR STORY SECTION
-    ====================================================================== -->
-    <section class="story-section" id="story">
+    <!-- 3. OUR STORY -->
+    <section id="story" class="story-section">
       <div class="container story-grid">
-        <div class="story-media reveal">
-          <div class="story-photo">
-            <img
-              data-img="story"
-              alt="Warm, sunlit café seating at Adda Bean Café designed for long conversations over coffee"
-            />
-          </div>
+        <div class="story-photo reveal">
+          <img data-img="ownerStory" src="" alt="Freshly poured specialty latte and warm café corner at Adda Bean Café" />
         </div>
 
-        <div class="story-content reveal">
+        <div class="reveal">
           <span class="section-eyebrow">Our Story</span>
-          <h2 class="section-heading">From late-night deployments to slow Kolkata mornings.</h2>
-
+          <h2 class="section-title">From spreadsheets to slow-steeped brews.</h2>
           <blockquote class="story-quote">
-            “I’m Arjun Sen, 30. I left my corporate IT job to open the kind of place I always wanted: great coffee, Kolkata flavours, and room for long conversations with friends.”
+            “I'm Arjun Sen, 30. I left my corporate IT job to open the kind of place I always wanted: great coffee, Kolkata flavours, and room for long conversations with friends.”
           </blockquote>
-
           <p class="story-body">
-            After years of back-to-back standups and rushed takeaway cups, I missed what makes South Kolkata special—the unhurried rhythm of real <em>adda</em>. At Adda Bean Café, we pair third-wave Indian specialty beans with the nostalgic tastes we grew up loving: winter Nolen Gur, fragrant Darjeeling tea, fiery kasundi, and creamy mishti doi. Stay for twenty minutes or three hours—nobody here is watching the clock.
+            After years of rushed desk coffees and clock-watching meetings, I wanted to build a neighbourhood hangout in South Kolkata where nobody hurries you out the door. Whether you're pairing winter Nolen Gur with a velvety espresso or sharing a plate of Kosha Chicken Croissants over a two-hour catch-up, you're right at home.
           </p>
-
-          <div class="story-pillars">
-            <div class="pillar-chip">
-              <strong>100%</strong>
-              <span>Indian Arabica</span>
-            </div>
-            <div class="pillar-chip">
-              <strong>Kolkata</strong>
-              <span>Signature Twist</span>
-            </div>
-            <div class="pillar-chip">
-              <strong>Zero</strong>
-              <span>Table Rush</span>
+          <div class="founder-tag">
+            <div class="founder-avatar">AS</div>
+            <div>
+              <strong>Arjun Sen</strong>
+              <div style="font-size: 0.86rem; color: var(--espresso-soft);">Founder, Adda Bean Café · Kolkata</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =====================================================================
-         4. MENU HIGHLIGHTS SECTION
-    ====================================================================== -->
-    <section class="menu-section" id="menu">
+    <!-- 4. MENU HIGHLIGHTS -->
+    <section id="menu">
       <div class="container">
-        <div class="section-header-center reveal">
+        <div class="menu-header reveal">
           <span class="section-eyebrow">Menu Highlights</span>
-          <h2 class="section-heading">Specialty brews &amp; Kolkata-soul plates.</h2>
-          <p class="section-sub">
-            Crafted fresh all day—whether you’re dropping in for an 18-hour cold brew or sharing plates with the whole gang.
+          <h2 class="section-title">Kolkata flavours, craft café style.</h2>
+          <p class="section-lead">
+            Six signatures crafted from scratch every morning—celebrating Bengali nostalgia alongside serious specialty coffee.
           </p>
         </div>
 
         <div class="menu-grid">
-          <!-- Item 1 -->
+          <!-- Card 1 -->
           <article class="menu-card reveal">
-            <div class="menu-card-img-wrap">
-              <img
-                data-img="darjeelingColdBrew"
-                alt="Chilled glass of Darjeeling Cold Brew coffee over crystal ice"
-                loading="lazy"
-              />
+            <div class="menu-img-wrap">
+              <img data-img="darjeelingColdBrew" src="" alt="Darjeeling Cold Brew served chilled over crystal ice in a tall glass" />
               <span class="price-badge">₹220</span>
             </div>
-            <div class="menu-card-body">
-              <h3 class="menu-card-title">Darjeeling Cold Brew</h3>
-              <p class="menu-card-desc">Slow-steeped 18 hours, smooth and bright.</p>
+            <div class="menu-content">
+              <div>
+                <h3>Darjeeling Cold Brew</h3>
+                <p>Slow-steeped 18 hours, smooth and bright.</p>
+              </div>
             </div>
           </article>
 
-          <!-- Item 2 -->
+          <!-- Card 2 -->
           <article class="menu-card reveal">
-            <div class="menu-card-img-wrap">
-              <img
-                data-img="nolenGurLatte"
-                alt="Hot Nolen Gur Latte topped with velvety microfoam art"
-                loading="lazy"
-              />
+            <div class="menu-img-wrap">
+              <img data-img="nolenGurLatte" src="" alt="Nolen Gur Latte with silky steamed milk and winter date-palm jaggery" />
               <span class="price-badge">₹240</span>
             </div>
-            <div class="menu-card-body">
-              <h3 class="menu-card-title">Nolen Gur Latte</h3>
-              <p class="menu-card-desc">Espresso with winter date-palm jaggery.</p>
+            <div class="menu-content">
+              <div>
+                <h3>Nolen Gur Latte</h3>
+                <p>Espresso with winter date-palm jaggery.</p>
+              </div>
             </div>
           </article>
 
-          <!-- Item 3 -->
+          <!-- Card 3 -->
           <article class="menu-card reveal">
-            <div class="menu-card-img-wrap">
-              <img
-                data-img="masalaChaiTiramisu"
-                alt="Slice of Masala Chai Tiramisu dusted with warm spices and cocoa"
-                loading="lazy"
-              />
+            <div class="menu-img-wrap">
+              <img data-img="masalaChaiTiramisu" src="" alt="Masala Chai Tiramisu dusted with warm spices and cocoa" />
               <span class="price-badge">₹260</span>
             </div>
-            <div class="menu-card-body">
-              <h3 class="menu-card-title">Masala Chai Tiramisu</h3>
-              <p class="menu-card-desc">Our chai-soaked twist on the classic.</p>
+            <div class="menu-content">
+              <div>
+                <h3>Masala Chai Tiramisu</h3>
+                <p>Our chai-soaked twist on the classic.</p>
+              </div>
             </div>
           </article>
 
-          <!-- Item 4 -->
+          <!-- Card 4 -->
           <article class="menu-card reveal">
-            <div class="menu-card-img-wrap">
-              <img
-                data-img="koshaChickenCroissant"
-                alt="Golden flaky butter croissant stuffed with slow-cooked Kosha Chicken"
-                loading="lazy"
-              />
+            <div class="menu-img-wrap">
+              <img data-img="koshaChickenCroissant" src="" alt="Flaky golden butter croissant filled with spiced Kosha Chicken" />
               <span class="price-badge">₹280</span>
             </div>
-            <div class="menu-card-body">
-              <h3 class="menu-card-title">Kosha Chicken Croissant</h3>
-              <p class="menu-card-desc">Flaky, buttery, slow-cooked Bengali filling.</p>
+            <div class="menu-content">
+              <div>
+                <h3>Kosha Chicken Croissant</h3>
+                <p>Flaky, buttery, slow-cooked Bengali filling.</p>
+              </div>
             </div>
           </article>
 
-          <!-- Item 5 -->
+          <!-- Card 5 -->
           <article class="menu-card reveal">
-            <div class="menu-card-img-wrap">
-              <img
-                data-img="kasundiAvocadoToast"
-                alt="Toasted sourdough topped with smashed avocado and Bengali kasundi mustard"
-                loading="lazy"
-              />
+            <div class="menu-img-wrap">
+              <img data-img="kasundiAvocadoToast" src="" alt="Artisan sourdough toast topped with creamy avocado and Bengali kasundi mustard" />
               <span class="price-badge">₹300</span>
             </div>
-            <div class="menu-card-body">
-              <h3 class="menu-card-title">Kasundi Avocado Toast</h3>
-              <p class="menu-card-desc">Sourdough, avocado, a kick of mustard.</p>
+            <div class="menu-content">
+              <div>
+                <h3>Kasundi Avocado Toast</h3>
+                <p>Sourdough, avocado, a kick of mustard.</p>
+              </div>
             </div>
           </article>
 
-          <!-- Item 6 -->
+          <!-- Card 6 -->
           <article class="menu-card reveal">
-            <div class="menu-card-img-wrap">
-              <img
-                data-img="mishtiDoiCheesecake"
-                alt="Creamy slice of caramelized Mishti Doi Cheesecake"
-                loading="lazy"
-              />
+            <div class="menu-img-wrap">
+              <img data-img="mishtiDoiCheesecake" src="" alt="Creamy caramelized Mishti Doi Cheesecake slice on a dessert plate" />
               <span class="price-badge">₹250</span>
             </div>
-            <div class="menu-card-body">
-              <h3 class="menu-card-title">Mishti Doi Cheesecake</h3>
-              <p class="menu-card-desc">Creamy, tangy, unmistakably Kolkata.</p>
+            <div class="menu-content">
+              <div>
+                <h3>Mishti Doi Cheesecake</h3>
+                <p>Creamy, tangy, unmistakably Kolkata.</p>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- =====================================================================
-         5. VISIT US SECTION
-    ====================================================================== -->
-    <section class="visit-section" id="visit">
+    <!-- 5. VISIT US -->
+    <section id="visit" class="visit-section">
       <div class="container">
         <div class="reveal">
           <span class="section-eyebrow">Visit Us</span>
-          <h2 class="section-heading">Pull up a chair in Gariahat.</h2>
-          <p class="section-sub">
-            Easy to reach by Metro, cab, bike, or car—with basement parking sorted so you never circle the block.
+          <h2 class="section-title">Pull up a chair in Gariahat.</h2>
+          <p class="section-lead">
+            Easy to reach by metro, walk, bike, or car—tucked right beside the food court on the 2nd floor.
           </p>
         </div>
 
         <div class="visit-grid">
-          <div class="visit-details">
-            <!-- Address & Floor -->
-            <div class="info-tile reveal">
-              <div class="info-icon" aria-hidden="true">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-              </div>
+          <div class="visit-details reveal">
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">📍</div>
               <div>
                 <h3>Address &amp; Floor</h3>
                 <p>
                   Shop 214, 2nd Floor, Gariahat Square Mall,<br />
                   22 Hindustan Park, Gariahat, Kolkata 700029
                 </p>
-                <span class="highlight-shop">Shop 214 · 2nd Floor (Next to the food court)</span>
+                <span class="highlight-chip">Shop 214 · 2nd Floor (Next to the food court)</span>
               </div>
             </div>
 
-            <!-- How to Reach -->
-            <div class="info-tile reveal">
-              <div class="info-icon" aria-hidden="true">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10" />
-                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
-                </svg>
-              </div>
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">🧭</div>
               <div>
                 <h3>How to Reach</h3>
                 <p>
@@ -1392,14 +995,8 @@
               </div>
             </div>
 
-            <!-- Parking Details -->
-            <div class="info-tile reveal">
-              <div class="info-icon" aria-hidden="true">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="3" width="18" height="18" rx="4" />
-                  <path d="M9 17V7h4a3 3 0 0 1 0 6H9" />
-                </svg>
-              </div>
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">🅿️</div>
               <div>
                 <h3>Car &amp; Two-Wheeler Parking</h3>
                 <p>
@@ -1408,14 +1005,8 @@
               </div>
             </div>
 
-            <!-- Hours -->
-            <div class="info-tile reveal">
-              <div class="info-icon" aria-hidden="true">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10" />
-                  <polyline points="12 6 12 12 16 14" />
-                </svg>
-              </div>
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">🕒</div>
               <div>
                 <h3>Opening Hours</h3>
                 <p><strong>Open every day, 10 AM – 10 PM</strong> (including Sundays &amp; holidays).</p>
@@ -1423,21 +1014,16 @@
             </div>
           </div>
 
-          <!-- Embedded Google Map -->
-          <div class="map-wrapper reveal">
+          <div class="map-card reveal">
             <iframe
-              title="Map showing Adda Bean Café at 22 Hindustan Park, Gariahat, Kolkata 700029"
-              src="https://maps.google.com/maps?q=22+Hindustan+Park,+Gariahat,+Kolkata+700029&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              title="Google Map showing 22 Hindustan Park, Gariahat, Kolkata 700029"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
-            ></iframe>
-            <div class="map-footer-bar">
+              src="https://maps.google.com/maps?q=22+Hindustan+Park,+Gariahat,+Kolkata+700029&t=&z=16&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+            <div class="map-footer">
               <span>22 Hindustan Park, Gariahat, Kolkata</span>
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=22+Hindustan+Park+Gariahat+Kolkata+700029"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a href="https://maps.google.com/?q=22+Hindustan+Park,+Gariahat,+Kolkata+700029" target="_blank" rel="noopener">
                 Open in Google Maps ↗
               </a>
             </div>
@@ -1446,215 +1032,118 @@
       </div>
     </section>
 
-    <!-- =====================================================================
-         6. CONTACT SECTION
-    ====================================================================== -->
-    <section class="contact-section" id="contact">
+    <!-- 6. CONTACT -->
+    <section id="contact">
       <div class="container">
-        <div class="section-header-center reveal">
+        <div class="reveal">
           <span class="section-eyebrow">Contact</span>
-          <h2 class="section-heading">Say hello or save a corner table.</h2>
-          <p class="section-sub">
-            No complicated forms—just tap to WhatsApp, call, email, or DM us directly.
+          <h2 class="section-title">Say hello before you drop by.</h2>
+          <p class="section-lead">
+            Got a big group coming for adda, need directions from the parking level, or want to check today's fresh bakes? Tap below.
           </p>
         </div>
 
         <div class="contact-grid">
-          <!-- WhatsApp -->
-          <a
-            href="https://wa.me/919000012345?text=Hi%20Adda%20Bean%20Caf%C3%A9!%20I%27d%20love%20to%20get%20in%20touch."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="contact-card whatsapp-featured reveal"
-          >
-            <div class="contact-card-top">
-              <div class="contact-icon" aria-hidden="true">
-                <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                </svg>
-              </div>
-            </div>
-            <div>
-              <div class="contact-label">WhatsApp Us</div>
-              <div class="contact-value">+91 90000 12345</div>
-            </div>
-            <span class="contact-action-hint">Chat on WhatsApp →</span>
-          </a>
-
-          <!-- Tap to Call -->
           <a href="tel:+919000012345" class="contact-card reveal">
-            <div class="contact-card-top">
-              <div class="contact-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
-              </div>
-            </div>
+            <div class="contact-icon" aria-hidden="true">📞</div>
             <div>
               <div class="contact-label">Tap to Call</div>
               <div class="contact-value">+91 90000 12345</div>
             </div>
-            <span class="contact-action-hint">Call the café →</span>
+            <div class="contact-action">Call now →</div>
           </a>
 
-          <!-- Email -->
-          <a href="mailto:hello@addabean.cafe" class="contact-card reveal">
-            <div class="contact-card-top">
-              <div class="contact-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect width="20" height="16" x="2" y="4" rx="2" />
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                </svg>
-              </div>
+          <a href="https://wa.me/919000012345?text=Hi%20Adda%20Bean%20Caf%C3%A9!%20" target="_blank" rel="noopener" class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">💬</div>
+            <div>
+              <div class="contact-label">WhatsApp</div>
+              <div class="contact-value">+91 90000 12345</div>
             </div>
+            <div class="contact-action">Chat on WhatsApp →</div>
+          </a>
+
+          <a href="mailto:hello@addabean.cafe" class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">✉️</div>
             <div>
               <div class="contact-label">Email</div>
               <div class="contact-value">hello@addabean.cafe</div>
             </div>
-            <span class="contact-action-hint">Send an email →</span>
+            <div class="contact-action">Send an email →</div>
           </a>
 
-          <!-- Instagram -->
-          <a
-            href="https://instagram.com/addabean.cafe"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="contact-card reveal"
-          >
-            <div class="contact-card-top">
-              <div class="contact-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                </svg>
-              </div>
-            </div>
+          <a href="https://instagram.com/addabean.cafe" target="_blank" rel="noopener" class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">📸</div>
             <div>
               <div class="contact-label">Instagram</div>
               <div class="contact-value">@addabean.cafe</div>
             </div>
-            <span class="contact-action-hint">Follow &amp; DM →</span>
+            <div class="contact-action">Follow our feed →</div>
           </a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- =====================================================================
-       7. FOOTER
-  ====================================================================== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <div>
-          <a href="#top" class="brand">
-            <span class="brand-mark" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
-                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
-              </svg>
-            </span>
-            <span>Adda Bean Café</span>
-          </a>
-          <p class="footer-tagline">Good coffee. Better adda.</p>
-          <p class="footer-meta">
-            Shop 214, 2nd Floor, Gariahat Square Mall, 22 Hindustan Park, Kolkata 700029 · Open daily, 10 AM – 10 PM
-          </p>
-        </div>
-
-        <nav class="footer-links" aria-label="Footer Navigation">
-          <a href="#story">Our Story</a>
-          <a href="#menu">Menu</a>
-          <a href="#visit">Visit Us</a>
-          <a href="#contact">Contact</a>
-          <a href="https://wa.me/919000012345" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        </nav>
+  <!-- 7. FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong class="brand-font" style="color: var(--espresso); font-size: 1.1rem;">Adda Bean Café</strong>
+        <span> · Good coffee. Better adda.</span>
       </div>
-
-      <div class="footer-bottom">
-        <span>© <span id="currentYear"></span> Adda Bean Café, Kolkata. All rights reserved.</span>
-        <span>Brewed with love in Gariahat.</span>
+      <div>
+        Shop 214, 2nd Floor, Gariahat Square Mall, Kolkata 700029 · Open daily 10 AM – 10 PM
+      </div>
+      <div>
+        © <span id="year"></span> Adda Bean Café
       </div>
     </div>
   </footer>
 
-  <!-- =====================================================================
-       JAVASCRIPT: IMAGE LOADER, MOBILE NAV, SCROLL EFFECTS
-  ====================================================================== -->
   <script>
-    (function () {
-      // 1. Hydrate all <img> elements from the centralized CAFE_IMAGES object
-      const imageElements = document.querySelectorAll("img[data-img]");
-      imageElements.forEach((img) => {
-        const key = img.getAttribute("data-img");
-        if (CAFE_IMAGES && CAFE_IMAGES[key]) {
-          img.src = CAFE_IMAGES[key];
-        }
-        // Graceful fallback if a custom link ever fails to load
-        img.addEventListener("error", () => {
-          img.src = "https://placehold.co/800x600/23130c/faf4eb?text=Adda+Bean+Cafe";
-        });
+    // Populate all images from the CAFE_IMAGES config at the top of the file
+    document.querySelectorAll('[data-img]').forEach((img) => {
+      const key = img.getAttribute('data-img');
+      if (CAFE_IMAGES[key]) {
+        img.src = CAFE_IMAGES[key];
+      }
+    });
+
+    // Current copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+      menuToggle.textContent = isOpen ? '✕' : '☰';
+    });
+
+    document.querySelectorAll('.drawer-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
       });
+    });
 
-      // 2. Dynamic footer year
-      const yearEl = document.getElementById("currentYear");
-      if (yearEl) {
-        yearEl.textContent = new Date().getFullYear();
-      }
-
-      // 3. Mobile navigation drawer toggle
-      const menuToggle = document.getElementById("menuToggle");
-      const mobileMenu = document.getElementById("mobileMenu");
-
-      if (menuToggle && mobileMenu) {
-        menuToggle.addEventListener("click", () => {
-          const isOpen = mobileMenu.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-
-        // Close drawer when any mobile link is tapped
-        mobileMenu.querySelectorAll("a").forEach((link) => {
-          link.addEventListener("click", () => {
-            mobileMenu.classList.remove("open");
-            menuToggle.setAttribute("aria-expanded", "false");
-          });
-        });
-      }
-
-      // 4. Sticky header shadow on scroll
-      const navbar = document.getElementById("navbar");
-      window.addEventListener(
-        "scroll",
-        () => {
-          if (window.scrollY > 16) {
-            navbar.classList.add("scrolled");
-          } else {
-            navbar.classList.remove("scrolled");
+    // Subtle scroll reveal animation
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
           }
-        },
-        { passive: true }
-      );
+        });
+      },
+      { threshold: 0.12 }
+    );
 
-      // 5. Subtle scroll-reveal animation
-      const revealEls = document.querySelectorAll(".reveal");
-      if ("IntersectionObserver" in window) {
-        const observer = new IntersectionObserver(
-          (entries, obs) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-                obs.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
-        );
-        revealEls.forEach((el) => observer.observe(el));
-      } else {
-        revealEls.forEach((el) => el.classList.add("visible"));
-      }
-    })();
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
   </script>
 </body>
 </html>
