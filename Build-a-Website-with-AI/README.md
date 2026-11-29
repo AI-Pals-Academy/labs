@@ -1,0 +1,64 @@
+<p align="center">
+  <img src="../assets/logo.png" alt="AI Pals Academy" width="160">
+</p>
+
+# WB03 · Build a Website with AI
+
+Build a real one-page business website by chatting with Claude, ChatGPT or Gemini: no coding, no developer.
+You learn a simple three-step method, **Plan → Build → Ship**, then use it to take a website from an idea to a live link.
+
+**The scenario:** a friend has just opened **Adda Bean Café** in a mall in Kolkata and needs a website. You turn his rough description into a clear brief, give the same prompt to three AIs and compare their sites, swap in the café's own photos without changing the design, then put the site on GitHub and make it live with Vercel.
+
+▶️ **Video:** coming soon
+
+## What's here
+
+| File | What it is |
+|---|---|
+| `WB03-Build-a-Website-with-AI.pdf` | The workbook *(coming soon)* |
+| [`cafe-website-lab.zip`](cafe-website-lab.zip) | The starter files: every prompt plus the 8 café photos. Download and unzip |
+| [`cafe-website-lab/`](cafe-website-lab/) | The same starter files, to browse online |
+| [`finished-sites/`](finished-sites/) | The three finished websites (Claude, ChatGPT, Gemini), to compare with yours |
+
+## Quick start
+
+1. Download **`cafe-website-lab.zip`** (click the file, then the ↓ download button) and unzip it.
+2. Open Claude, ChatGPT or Gemini in your browser.
+3. Open `prompts.md` and start with prompt 1, the planning prompt.
+
+> **Tip:** `.md` files are plain text. Open them with Notepad (Windows) or TextEdit (Mac) and copy the prompts you need.
+
+## What you need
+
+- A free or paid account with Claude, ChatGPT or Gemini (all three if you want to compare)
+- A free GitHub account and a free Vercel account, for the Ship step
+- About 1–2 hours
+
+## What's inside the starter files
+
+```
+cafe-website-lab/
+├─ README.md       ← what each file is for
+├─ prompts.md      ← every prompt, in order: Plan → Build → Photos → Ship
+└─ images/         ← 8 café photos, ready to use
+   ├─ hero.png
+   ├─ story.png
+   ├─ cold-brew.png
+   ├─ latte.png
+   ├─ tiramisu.png
+   ├─ croissant.png
+   ├─ avocado-toast.png
+   └─ cheesecake.png
+```
+
+## How a finished site is organised
+
+```
+finished-sites/claude/
+├─ index.html      ← the whole website in one file
+└─ images/         ← its photos, always next to index.html
+```
+
+Keep `index.html` and `images/` together. If the `images` folder is missing or renamed, the photos break.
+
+The café, owner, address and phone number are made up. The photos were generated with ChatGPT to stand in for a real café's photos.
