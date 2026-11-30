@@ -229,7 +229,11 @@ To test a bigger change first, ask the AI to push to a branch such as `new-menu`
 Act as a security reviewer. Check this website file for security problems and explain them in plain English. Look for: passwords, API keys or private data in the code; scripts, fonts or images loaded from sites that aren't well known; links that open new tabs without rel="noopener"; forms that send data anywhere; and anything else a beginner should fix. Give me a short list: what you found, why it matters, and the exact fix. Don't change the design.
 ```
 
-Then turn on GitHub's secret checks: repo → Settings → Advanced Security → Secret Protection and Push protection.
+Then turn on GitHub's secret checks. They may be off, especially for repos owned by an organization:
+1. Repo → **Settings** → **Advanced Security** (called *Code security* in some accounts) → **Secret Protection** → **Enable**, and make sure **Push protection** is on.
+2. Your own account: profile picture → **Settings** → **Code security** → make sure **Push protection for yourself** is on.
+
+If GitHub blocks a push, don't force it: remove the secret and push again. If a real key was shared, cancel it and make a new one.
 
 ### Add the security headers
 
