@@ -4,7 +4,7 @@
 
 # WB03 · Build a Website with AI
 
-Build a real one-page business website by chatting with Claude, ChatGPT, Gemini or another AI chat: no coding, no developer.
+Vibe-code a real one-page business website by chatting with Claude, ChatGPT, Gemini or another AI chat: no coding, no developer, from first idea to a live site.
 You learn a simple three-step method, **Plan → Build → Ship**, then use it to take a website from an idea to a live link.
 
 **The scenario:** my friend Arjun has just opened **Adda Bean Café** in a mall in Kolkata. He isn't a tech person and his budget is tight, so he builds the website himself with an AI chat. You turn his rough description into a clear brief, give the same prompt to three AIs and compare their sites, swap in the café's own photos without changing the design, put the site on GitHub, make it live with Vercel, update it, protect it, and point a real web address at it.

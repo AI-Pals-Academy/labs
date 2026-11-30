@@ -85,7 +85,13 @@ Restyle my website as [minimal Japanese café / bold retro poster / dark and moo
 Use this design style for my café website: [paste the style prompt]. Keep all my content, sections and photos from the brief. Give me the complete updated index.html.
 ```
 
-Use other sites for inspiration only. Never copy another business's logo, name, photos or exact design.
+**D. Save a style once and reuse it (Claude design system, paid Claude plans):**
+
+```
+Create a design system for my café from the website I've attached: the colours, fonts, spacing, button and card styles. Name it "Adda Bean". Describe the style in words, but don't include any other company's logo, name or photos.
+```
+
+Use other sites and brands for inspiration only: a mood, not a copy. Never use another business's logo, name, photos or exact design, and don't save someone else's brand as your own design system.
 
 ### Part B: make the photos (ChatGPT)
 
@@ -216,6 +222,16 @@ To test a bigger change first, ask the AI to push to a branch such as `new-menu`
 ---
 
 ## Practice 9 · Protect it, pick one and go live on your own address
+
+### Ask a fresh AI chat to review the code (attach your index.html)
+
+```
+Act as a security reviewer. Check this website file for security problems and explain them in plain English. Look for: passwords, API keys or private data in the code; scripts, fonts or images loaded from sites that aren't well known; links that open new tabs without rel="noopener"; forms that send data anywhere; and anything else a beginner should fix. Give me a short list: what you found, why it matters, and the exact fix. Don't change the design.
+```
+
+Then turn on GitHub's secret checks: repo → Settings → Advanced Security → Secret Protection and Push protection.
+
+### Add the security headers
 
 ```
 Look at my index.html and write a vercel.json file with security headers for it: Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, Referrer-Policy and Permissions-Policy. Allow only the outside sites my page actually uses (for example Google Fonts and Google Maps). Then push vercel.json next to index.html in [owner/repo], branch main.

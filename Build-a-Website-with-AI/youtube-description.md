@@ -1,4 +1,4 @@
-Build a real business website just by chatting with AI: no coding, no developer, free to publish.
+Vibe-code a real business website just by chatting with AI: no coding, no developer, free to publish.
 
 My friend Arjun just opened a café on a tight budget. We give the same brief to Claude, ChatGPT and Gemini, compare the three websites on desktop and mobile, swap in the café's own photos, then ship it live with GitHub and Vercel: updates, security and a custom domain included.
 
@@ -11,16 +11,16 @@ https://github.com/AI-Pals-Academy/labs/tree/main/Build-a-Website-with-AI
 • A live link on Vercel that updates itself every time you change the site
 
 🧠 You'll learn
-• Plan → Build → Ship: the loop for any AI-made website
+• What vibe coding is, and how to vibe code safely with Plan → Build → Ship
 • How to write a build prompt the AI can't misread
-• How to change one thing without breaking the design
+• How to change one thing without breaking the design, and save your style as a reusable design system
 • Checking your site on phones with Chrome's phone view
 • GitHub and Vercel in plain English: connectors, auto-publishing (CI/CD), preview branches, rollback
-• Security headers (C → B+), analytics, Hobby vs Pro, Vercel vs Netlify, and connecting your own domain
+• Keeping AI-written code safe: AI code review, GitHub secret scanning, security headers (C → B+), analytics, Hobby vs Pro, Vercel vs Netlify, and connecting your own domain
 
 ⏱️ Chapters
 00:00 Arjun's problem: a website on a tight budget
-00:00 Plan → Build → Ship
+00:00 What is vibe coding? Plan → Build → Ship
 00:00 Plan: let the AI ask the questions
 00:00 Build: one prompt, three AIs
 00:00 Desktop and mobile: comparing the three sites
@@ -35,4 +35,4 @@ https://github.com/AI-Pals-Academy/labs/tree/main/Build-a-Website-with-AI
 📚 More workbooks
 https://github.com/AI-Pals-Academy/labs
 
-#AIPalsAcademy #BuildWithAI #NoCode #Vercel #ChatGPT
+#AIPalsAcademy #VibeCoding #BuildWithAI #NoCode #Vercel
