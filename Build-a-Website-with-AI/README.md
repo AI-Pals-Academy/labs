@@ -7,7 +7,7 @@
 Build a real one-page business website by chatting with Claude, ChatGPT or Gemini: no coding, no developer.
 You learn a simple three-step method, **Plan → Build → Ship**, then use it to take a website from an idea to a live link.
 
-**The scenario:** a friend has just opened **Adda Bean Café** in a mall in Kolkata and needs a website. You turn his rough description into a clear brief, give the same prompt to three AIs and compare their sites, swap in the café's own photos without changing the design, then put the site on GitHub and make it live with Vercel.
+**The scenario:** my friend Arjun has just opened **Adda Bean Café** in a mall in Kolkata. He isn't a tech person and his budget is tight, so he builds the website himself with an AI chat. You turn his rough description into a clear brief, give the same prompt to three AIs and compare their sites, swap in the café's own photos without changing the design, put the site on GitHub, make it live with Vercel, update it, protect it, and point a real web address at it.
 
 ▶️ **Video:** coming soon
 
@@ -26,7 +26,7 @@ You learn a simple three-step method, **Plan → Build → Ship**, then use it t
 
 1. Download **`cafe-website-lab.zip`** (click the file, then the ↓ download button) and unzip it.
 2. Open Claude, ChatGPT or Gemini in your browser.
-3. Open `prompts.md` and start with prompt 1, the planning prompt.
+3. Open `prompts.md` and start with Practice 1, the planning prompt.
 
 > **Tip:** `.md` files are plain text. Open them with Notepad (Windows) or TextEdit (Mac) and copy the prompts you need.
 
@@ -34,14 +34,14 @@ You learn a simple three-step method, **Plan → Build → Ship**, then use it t
 
 - A free or paid account with Claude, ChatGPT or Gemini (all three if you want to compare)
 - A free GitHub account and a free Vercel account, for the Ship step
-- About 1–2 hours
+- About 2–3 hours
 
 ## What's inside the starter files
 
 ```
 cafe-website-lab/
 ├─ README.md       ← what each file is for
-├─ prompts.md      ← every prompt, in order: Plan → Build → Photos → Ship
+├─ prompts.md      ← every prompt, in the same order as the workbook practices
 └─ images/         ← 8 café photos, ready to use
    ├─ hero.png
    ├─ story.png

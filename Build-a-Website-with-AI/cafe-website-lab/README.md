@@ -4,7 +4,7 @@ Everything you need to follow the workbook.
 
 | File | What it's for |
 |---|---|
-| `prompts.md` | Every prompt in the workbook, in order: Plan → Build → Photos → Ship |
+| `prompts.md` | Every prompt in the workbook, in the same order as the practices |
 | `images/` | 8 café photos (hero, story and six menu items). Put this folder next to your `index.html` |
 
 The café, its owner, address and phone number are made up.

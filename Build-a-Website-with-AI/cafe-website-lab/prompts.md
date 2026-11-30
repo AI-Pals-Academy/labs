@@ -1,18 +1,17 @@
 # Prompts: Build a Website with AI
 
-Every prompt from the workbook, in the order you use them.
-Copy the grey boxes into Claude, ChatGPT or Gemini.
+Every prompt from the WB03 workbook, in the same order as the practices.
+Copy the grey boxes into Claude, ChatGPT or Gemini (or any AI chat you like).
+Replace anything in `[square brackets]` with your own details.
 
-The example business is **Adda Bean Café**, a made-up café in Kolkata.
+The example business is **Adda Bean Café**, a made-up café in Kolkata run by my friend Arjun.
 Swap in your own business details wherever you see them.
 
 ---
 
-## PLAN
+## Practice 1 · Plan your website
 
-### 1. The planning prompt
-
-Use this first. It turns your rough description into a clear brief before any code is written.
+### The planning prompt
 
 ```
 I own a small café and I want a simple one-page website. I'll describe my café below in my own words. Don't write any code yet. First, turn what I say into a short website brief. Then list anything important that's missing and ask me up to 5 questions. After I answer, propose a page plan: the sections in order and what goes in each. Wait for my OK before building.
@@ -20,25 +19,25 @@ I own a small café and I want a simple one-page website. I'll describe my café
 Here's my café: [describe your business in your own words]
 ```
 
-**Example description (deliberately missing details, so the AI asks questions):**
+### Arjun's description (details missing on purpose, so the AI has to ask)
 
-> So I opened Adda Bean Café last month in Gariahat. We do coffee, chai, fresh croissants, avocado toast. It's modern, lots of wood and plants. People should be able to find us and call us. I want it to look good on phones.
+```
+So I opened Adda Bean Café last month in Gariahat. We do coffee, chai, fresh croissants, avocado toast. It's modern, lots of wood and plants. People should be able to find us and call us. I want it to look good on phones.
+```
 
-Answer the AI's questions, then check its page plan. Go back and forth until the plan is right. That's normal: planning is a loop, not a single step.
+Answer the AI's questions, then check its page plan. Going back and forth is normal.
 
 ---
 
-## BUILD
+## Practice 2 · Build it, three ways
 
-### 2. The build prompt
-
-When the plan is agreed, use one complete prompt with every detail. Use the **same prompt** in Claude, ChatGPT and Gemini to compare them.
+### The build prompt (same prompt in all three AIs)
 
 ```
 Build a modern one-page website for my café. Use the brief below.
 
 Café: Adda Bean Café. Tagline: "Good coffee. Better adda."
-Owner story: I'm Arjun Sen, 30. I left my corporate IT job to open the kind of place I always wanted: great coffee, Kolkata flavours, and room for long conversations with friends.
+Owner story: I'm Arjun Sen, 30. Opening my own café was my dream: great coffee, Kolkata flavours, and room for long conversations with friends.
 Location: Shop 214, 2nd Floor, Gariahat Square Mall, 22 Hindustan Park, Gariahat, Kolkata 700029. 5 min walk from Gariahat crossing; nearest metro: Kalighat.
 Parking: underground car parking in the mall (entry from Hindustan Park Road), plus a dedicated two-wheeler parking area. Take the lift or escalator to the 2nd floor; we're next to the food court.
 Hours: Open every day, 10 AM – 10 PM.
@@ -60,25 +59,27 @@ Photos: use stock photos that match each item. Only use image links you're confi
 Technical rules: one single index.html file with CSS and JavaScript inside it. Mobile-first and fully responsive. No online ordering, no forms that need a server, no database. Make the phone number tap-to-call and use a wa.me link for WhatsApp. Add alt text to images. Show me a live preview, then give me the complete file.
 ```
 
-**Check before you move on:** open the file in your browser, click every button, look at every photo (one may be broken), and read every line. AIs sometimes add facts you never gave them.
+Save the file as `index.html`, put the `images` folder next to it, open it in Chrome and read every line.
 
-### 3. Optional: steer the design
+---
 
-Pick one of these if you want a different look. Keep your content; change only the style.
+## Practice 3 · Make it yours: design and photos
 
-**A. Show a screenshot.** Attach a screenshot of a website you like.
+### Part A: steer the design (pick one)
+
+**A. Show a screenshot** (attach a screenshot of a site you like):
 
 ```
 Make my website feel like the screenshot I've attached: similar layout, spacing, colours and font style. Keep all my content and photos. Don't copy any logo, brand name or text from the screenshot. Give me the complete updated index.html.
 ```
 
-**B. Name a style.**
+**B. Name a style:**
 
 ```
 Restyle my website as [minimal Japanese café / bold retro poster / dark and moody / bright and playful]. Keep all my content, sections and photos. Give me the complete updated index.html.
 ```
 
-**C. Borrow a design prompt.** Browse a design prompt library such as superdesign.dev/library, copy a style prompt you like, then add:
+**C. Borrow a design prompt** (for example from superdesign.dev):
 
 ```
 Use this design style for my café website: [paste the style prompt]. Keep all my content, sections and photos from the brief. Give me the complete updated index.html.
@@ -86,13 +87,9 @@ Use this design style for my café website: [paste the style prompt]. Keep all m
 
 Use other sites for inspiration only. Never copy another business's logo, name, photos or exact design.
 
----
+### Part B: make the photos (ChatGPT)
 
-## PHOTOS
-
-### 4. Make the photos (ChatGPT)
-
-In real life, use real photos of your own food and place. Here, AI photos stand in for the café owner's photos.
+If you have real photos, skip this and name your files the same way.
 
 ```
 I'm making photos for a modern café website: "Adda Bean Café" in Kolkata, India. Please create the 8 images below.
@@ -114,14 +111,14 @@ Create them one after another without waiting for me. Label each image with its 
 If it stops early, reply **"continue with the rest"**. If one image comes out small or odd:
 
 ```
-Please regenerate cheesecake.png at the same size and style as the other images, same scene.
+Please regenerate [cheesecake.png] at the same size and style as the other images, same scene.
 ```
 
 The finished photos are in the `images` folder next to this file.
 
-### 5. Swap in your photos (all three AIs)
+### Part B: swap in your photos
 
-Put the `images` folder next to your `index.html`. You don't need to upload the photos to the AI: it only needs the file names. Send this in the **same chat** that built your site (or attach your `index.html` in a new chat).
+Put the `images` folder next to your `index.html`, then send the version for your AI in the chat that built the site.
 
 **Claude**
 
@@ -160,9 +157,7 @@ Give me the complete updated index.html.
 
 Your site's photo list may use different names. Look at the top of your `index.html` and match them.
 
-### 6. Fix what the AI missed
-
-After the swap, read the page again. Our ChatGPT site still said "Photos are illustrative stock images", so we asked:
+### Fix what the AI missed
 
 ```
 One small fix: below the menu cards, the line "Photos are illustrative stock images." is no longer accurate. Change it to "Photos are for illustration." Don't change anything else: same layout, text, colours, fonts and image paths. Give me the complete updated index.html.
@@ -170,26 +165,66 @@ One small fix: below the menu cards, the line "Photos are illustrative stock ima
 
 ---
 
-## SHIP
+## Practice 5 · Connect your AI to GitHub and Vercel
 
-Your site is a folder: `index.html` plus the `images` folder. Both must go to GitHub, or the photos will break once the site is live.
-
-### 7. Push to GitHub with ChatGPT (GitHub connected)
-
-Before you start, on github.com:
-1. Create a repository (tick "Add a README"). ChatGPT can't create one for you.
-2. Upload your `images` folder: **Add file → Upload files**, drag in the `images` folder, then **Commit changes**. Photos are easier to upload yourself than through a chat.
+If Vercel says the AI isn't authorized for your team, open the Authorize link it gives you, approve, then reply:
 
 ```
-Push my website to GitHub. Repository: [your-username]/[your-repo], branch main, folder: [folder path, or leave empty for the top level].
-Add the complete index.html from this chat as [folder path]/index.html. The photos are already in [folder path]/images/, so don't add or change any images.
-Commit message: "Add café website". Don't change any other files. When you're done, give me the link to the file on GitHub.
+I've approved it. Please continue.
 ```
 
-If ChatGPT checks the destination, gets "404 Not Found" and stops, that's expected: the file doesn't exist yet. Reply:
+---
+
+## Practice 6 · Put it on GitHub
+
+First, on github.com: create a repository (tick "Add a README") and upload your `images` folder (Add file → Upload files → Commit changes).
+
+### Let the AI save index.html (Claude, ChatGPT)
+
+```
+Push my website to GitHub. Repository: [your-username]/[your-repo], branch main, folder: [folder path, or leave empty for the top level]. Add the complete index.html from this chat as [folder path]/index.html. The photos are already in [folder path]/images/, so don't add or change any images. Commit message: "Add café website". Don't change any other files. When you're done, give me the link to the file on GitHub.
+```
+
+If ChatGPT gets "404 Not Found" and stops:
 
 ```
 The 404 is expected: the file doesn't exist yet. Please create it as a new file at [folder path]/index.html with the complete latest index.html, commit to main, and send me the link.
 ```
 
-If ChatGPT says it can't push, use the manual steps in the workbook (Ship by hand).
+Using Gemini, Microsoft Copilot or another AI? Upload `index.html` yourself: Add file → Upload files → Commit changes.
+
+---
+
+## Practice 7 · Publish it on Vercel
+
+```
+Deploy my website to Vercel. Create a new project called [project-name] from my GitHub repository [owner/repo], branch main. Set the Root Directory to [folder that holds index.html], or leave it empty if index.html is at the top level. Deploy it to production and give me the live link. If Vercel says you're not authorized for my team, give me the Vercel link to authorize team access, wait for me to approve it, then try again.
+```
+
+Manual route: vercel.com/new → Import your repo → Application Preset: Other → Root Directory: the folder with `index.html` → Deploy. Then check the live link in an Incognito window.
+
+---
+
+## Practice 8 · Update it, test it, undo it
+
+```
+Keep the website exactly as it is. Only change the hero tagline to "Good coffee. Even better adda." Then push the updated index.html to [owner/repo], branch main, folder [folder path], with the commit message "Update tagline".
+```
+
+To test a bigger change first, ask the AI to push to a branch such as `new-menu` instead of `main`, check its Preview link in Vercel, then merge it on GitHub.
+
+---
+
+## Practice 9 · Protect it, pick one and go live on your own address
+
+```
+Look at my index.html and write a vercel.json file with security headers for it: Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, Referrer-Policy and Permissions-Policy. Allow only the outside sites my page actually uses (for example Google Fonts and Google Maps). Then push vercel.json next to index.html in [owner/repo], branch main.
+```
+
+---
+
+## Reference · Office example: a spreadsheet becomes a dashboard
+
+```
+I've attached a spreadsheet of our monthly sales by region. Don't build anything yet. Suggest 4 charts and 1 summary table that would help a manager see how we're doing, and ask me what's missing. After I agree, build it as one index.html with the data inside it.
+```
