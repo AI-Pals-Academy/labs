@@ -1,0 +1,137 @@
+/* style.css — this file controls how the page LOOKS. */
+
+/* ---------- Colors ---------- */
+/* We store each color in a "variable" (a name starting with --),
+   so we can swap them all at once for dark mode. */
+
+/* Light mode colors (the default). */
+:root {
+  --bg-start: #7f5af0;            /* background gradient: top-left color */
+  --bg-end: #2cb1ff;              /* background gradient: bottom-right color */
+  --card-bg: #ffffff;             /* the card's background */
+  --heading: #1f1d2b;             /* the big heading text */
+  --subtitle: #6b6b7b;            /* the small grey text */
+  --shadow: rgba(0, 0, 0, 0.2);   /* the card's shadow */
+  --toggle-bg: rgba(255, 255, 255, 0.85); /* the dark mode button's background */
+}
+
+/* Dark mode colors. These replace the ones above when the <body> has class="dark".
+   script.js adds or removes that class when you click the toggle. */
+body.dark {
+  --bg-start: #1a1530;
+  --bg-end: #0b2a3d;
+  --card-bg: #24213a;
+  --heading: #f4f3ff;
+  --subtitle: #b4b2c8;
+  --shadow: rgba(0, 0, 0, 0.5);
+  --toggle-bg: rgba(36, 33, 58, 0.9);
+}
+
+/* ---------- Layout ---------- */
+
+/* Make sizes easier to reason about: padding is included inside a box's width. */
+* {
+  box-sizing: border-box;
+}
+
+/* The whole page. */
+body {
+  margin: 0;                      /* remove the browser's default gap around the edge */
+  min-height: 100vh;              /* fill the full height of the screen */
+  display: flex;                  /* flexbox helps us center things... */
+  align-items: center;            /* ...vertically */
+  justify-content: center;        /* ...and horizontally */
+  padding: 20px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; /* clean built-in font */
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end)); /* var() reads a color variable */
+}
+
+/* The card in the middle. */
+.card {
+  background: var(--card-bg);
+  width: 100%;
+  max-width: 440px;               /* never wider than this, but shrinks on phones */
+  padding: 40px 32px;
+  border-radius: 20px;            /* rounded corners */
+  box-shadow: 0 20px 50px var(--shadow); /* soft shadow so it "floats" */
+  text-align: center;
+  transition: background-color 0.3s; /* fade smoothly when switching modes */
+}
+
+/* The waving hand emoji. */
+.wave {
+  font-size: 48px;
+  display: inline-block;
+  animation: wave 2s ease-in-out infinite; /* uses the "wave" animation below */
+  transform-origin: 70% 70%;      /* rotate around the wrist, not the middle */
+}
+
+/* The big "Hello, World!" heading. */
+h1 {
+  margin: 12px 0 8px;
+  font-size: 2.4rem;
+  color: var(--heading);
+}
+
+/* The small grey line under the heading. */
+.subtitle {
+  margin: 0 0 28px;
+  color: var(--subtitle);
+  line-height: 1.5;
+}
+
+/* ---------- The "Say it another way" button ---------- */
+
+#change-button {
+  font: inherit;                  /* use the same font as the page */
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #7f5af0, #2cb1ff);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 999px;           /* fully rounded "pill" shape */
+  cursor: pointer;                /* show a hand cursor on hover */
+  transition: transform 0.15s, box-shadow 0.15s; /* smooth hover effect */
+}
+
+/* When the mouse is over the button: lift it slightly. */
+#change-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(127, 90, 240, 0.4);
+}
+
+/* When the button is pressed: push it back down. */
+#change-button:active {
+  transform: translateY(0);
+}
+
+/* ---------- The dark mode toggle button ---------- */
+
+.theme-toggle {
+  position: fixed;                /* stays in the same spot even if the page scrolls */
+  top: 16px;
+  right: 16px;
+  width: 48px;                    /* 48px is big enough to tap easily with a finger */
+  height: 48px;
+  font-size: 22px;
+  line-height: 1;
+  background: var(--toggle-bg);
+  border: none;
+  border-radius: 50%;             /* a perfect circle */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);          /* grow a little on hover */
+}
+
+/* ---------- Animation ---------- */
+
+/* The waving motion: tilt the hand back and forth, then rest. */
+@keyframes wave {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  10%, 30%      { transform: rotate(14deg); }
+  20%, 40%      { transform: rotate(-8deg); }
+}

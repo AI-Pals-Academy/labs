@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- This line tells the browser "this is a modern HTML page". -->
+<html lang="en">
+  <head>
+    <!-- The <head> holds settings and links. Nothing here shows on the page itself. -->
+    <meta charset="UTF-8" />
+    <!-- Makes the page fit nicely on phone screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- The text shown on the browser tab. -->
+    <title>Hello, World!</title>
+    <!-- Connects our styles (colors, fonts, layout) from style.css. -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- The <body> is everything you actually see on the page. -->
+
+    <!-- The dark mode button, in the top-right corner. -->
+    <!-- aria-label describes the button for screen readers; script.js keeps it up to date. -->
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">
+      🌙
+    </button>
+
+    <!-- A "card": a white box in the middle of the screen. -->
+    <main class="card">
+      <!-- A waving hand emoji, just for fun. -->
+      <div class="wave" aria-hidden="true">👋</div>
+
+      <!-- The big heading. The id lets script.js find and change it. -->
+      <h1 id="greeting">Hello, World!</h1>
+
+      <!-- A small line of text under the heading. -->
+      <p class="subtitle">My first website, built with HTML, CSS and JavaScript.</p>
+
+      <!-- A button. script.js decides what happens when you click it. -->
+      <button id="change-button" type="button">Say it another way</button>
+    </main>
+
+    <!-- Connects our JavaScript (the page's behavior) from script.js. -->
+    <!-- It goes at the bottom so the page is loaded before the script runs. -->
+    <script src="script.js"></script>
+  </body>
+</html>
