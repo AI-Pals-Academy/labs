@@ -16,7 +16,6 @@ https://github.com/AI-Pals-Academy/labs/tree/main/Claude-Code-for-Beginners
 • Reading approval cards before you click Allow
 • HTML, CSS and JavaScript in plain English
 • Git vs GitHub, plus commit, push, pull and clone
-• Keeping your email private with GitHub's noreply address
 • Going live on Vercel, and steering Claude Code from your phone
 
 ⏱️ Chapters

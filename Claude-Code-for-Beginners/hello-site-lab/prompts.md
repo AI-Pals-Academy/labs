@@ -4,7 +4,7 @@ Every prompt from the workbook, in the same order as the practices.
 Copy one at a time into the Claude Code message box (Code tab in the Claude desktop app).
 Words in [square brackets] are yours to fill in.
 
-Before you start: Practice 0 in the workbook (install Git, GitHub account, noreply email).
+Before you start: Practice 0 in the workbook (install Git, GitHub account, your name and email for Git).
 Project folder used in the workbook: `C:\ClaudeCodeProjects\hello-world-site`
 
 ## Practice 1: Open your project in the Code tab
@@ -32,8 +32,8 @@ Set up Git in this folder and make the first commit with the site files. Leave t
 ```
 
 ```
-Name: [your-github-username]
-Email: [your-noreply-address@users.noreply.github.com]
+Name: [your name]
+Email: [your email]
 Set them globally for all projects, then make the commit.
 ```
 
