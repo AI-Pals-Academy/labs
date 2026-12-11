@@ -1,13 +1,16 @@
 // script.js — this file controls what the page DOES.
 
 // A list of greetings to cycle through, one per click.
+// Each one says "Hello, World" in a language, followed by a name from that language.
 const greetings = [
-  "Hello, World!",       // English
-  "Hola, Mundo!",        // Spanish
-  "Bonjour, le Monde!",  // French
-  "नमस्ते, दुनिया!",       // Hindi
-  "Ciao, Mondo!",        // Italian
-  "こんにちは、世界！",     // Japanese
+  "Hello, World, Charles!",         // English  (Charles)
+  "Hola, Mundo, Sofía!",            // Spanish  (Sofía)
+  "Bonjour, le Monde, Amélie!",     // French   (Amélie)
+  "नमस्ते, दुनिया, विक्रम!",            // Hindi    (Vikram)
+  "নমস্কার, পৃথিবী, অনিতা!",          // Bengali  (Anita)
+  "வணக்கம், உலகம், கார்த்திக்!",       // Tamil    (Karthik)
+  "Ciao, Mondo, Marco!",            // Italian  (Marco)
+  "こんにちは、世界、ハルトさん！",     // Japanese (Haruto)
 ];
 
 // Remember which greeting we're showing. 0 means the first one in the list.

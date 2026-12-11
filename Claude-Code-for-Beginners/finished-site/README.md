@@ -1,6 +1,6 @@
 # Hello World Site
 
-A tiny beginner website that says **"Hello, World!"** with a button that shows the greeting in other languages.
+A tiny beginner website that says **"Hello, World, Charles!"** with a button that shows the greeting in other languages, each followed by a name from that language: English, Spanish, French, Hindi, Bengali, Tamil, Italian and Japanese.
 
 It also has a **dark mode** button (🌙 / ☀️) in the top-right corner. Your choice is remembered when you reload the page. If you haven't chosen yet, the page follows your device's light or dark setting.
 
@@ -29,6 +29,7 @@ No installs, servers or command line needed.
 
 ### Easy things to try
 
-- **Change the heading:** edit `Hello, World!` in `index.html`.
+- **Change the heading:** edit `Hello, World, Charles!` in `index.html`.
+- **Change a name:** edit the names in the `greetings` list in `script.js`.
 - **Change the background colors:** edit `--bg-start` and `--bg-end` at the top of `style.css` (light mode), or under `body.dark` (dark mode).
-- **Add a greeting:** add a new line to the `greetings` list in `script.js`, for example `"Hallo, Welt!",`.
+- **Add a greeting:** add a new line to the `greetings` list in `script.js`, for example `"Hallo, Welt, Lukas!",`.
