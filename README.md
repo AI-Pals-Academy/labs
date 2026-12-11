@@ -14,6 +14,7 @@ Each workbook teaches the ideas first, with diagrams, and then walks you through
 | WB01 | **Agents & Subagents** | Build an AI team in Claude desktop: parallel and sequential agents, CLAUDE.md, skills | [▶️ Watch](https://youtu.be/YXF2EWgt7VQ) | [Open folder](Agents-and-Subagents/) |
 | WB02 | **Claude Projects Made Simple** | Plan, organize and automate big work with Claude Projects: threads, files, memory, connectors, scheduled tasks | [▶️ Watch](https://youtu.be/lC6wX7z1y4A) | [Open folder](Claude-Projects-Made-Simple/) |
 | WB03 | **Build a Website with AI** | Plan, build and ship a one-page business website with Claude, ChatGPT or Gemini, then put it live with GitHub and Vercel | [▶️ Watch](https://youtu.be/sgIOesDOcA8) | [Open folder](Build-a-Website-with-AI/) |
+| WB04 | **Build Your First Website with Claude Code** | Build a website on your own computer with Claude Code, save it with Git, push it to GitHub and steer it from your phone | ▶️ Coming soon | [Open folder](Claude-Code-for-Beginners/) |
 
 *More workbooks coming soon.*
 
